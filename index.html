@@ -3,13 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pet Zone — كل شي لقطتك وكلبك</title>
-<meta name="description" content="Pet Zone: طعام ومستلزمات القطط والكلاب لباب بيتك، وحجز موعد بعيادة Pet Zone، ومساعد ذكي اسمه ليو.">
+<title>Pet Zone بت زون | طعام ومستلزمات القطط والكلاب في دمشق وسوريا</title>
+<meta name="description" content="Pet Zone (بت زون): متجر طعام ومستلزمات القطط والكلاب مع توصيل داخل دمشق وشحن لكل المحافظات السورية والدفع عند الاستلام، وعيادة Pet Zone، ومساعد ذكي اسمه ليو.">
+<link rel="canonical" href="https://petzone.sy/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#3fada4">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<meta property="og:title" content="Pet Zone">
-<meta property="og:description" content="طعام ومستلزمات القطط والكلاب لباب بيتك، وحجز موعد بالعيادة بكبسة.">
-<meta property="og:image" content="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pet Zone">
+<meta property="og:locale" content="ar_SY">
+<meta property="og:url" content="https://petzone.sy/">
+<meta property="og:title" content="Pet Zone بت زون | كل شي لقطتك وكلبك">
+<meta property="og:description" content="طعام ومستلزمات القطط والكلاب لباب بيتك بدمشق، وشحن لكل المحافظات، وعيادة Pet Zone.">
+<meta property="og:image" content="https://petzone.sy/img/logo.png">
+<meta property="og:image:width" content="1816">
+<meta property="og:image:height" content="441">
+<meta property="og:image:alt" content="شعار Pet Zone">
+<meta name="twitter:card" content="summary_large_image">
+<!-- بيانات منظمة: تعرّف Google وGemini مين Pet Zone وشو بيبيع ووين وكيف التواصل -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://petzone.sy/#website",
+      "url": "https://petzone.sy/",
+      "name": "Pet Zone",
+      "alternateName": ["بت زون", "بيت زون", "Pet Zone Syria", "petzone.sy"],
+      "inLanguage": "ar",
+      "publisher": { "@id": "https://petzone.sy/#business" }
+    },
+    {
+      "@type": "PetStore",
+      "@id": "https://petzone.sy/#business",
+      "name": "Pet Zone",
+      "alternateName": ["بت زون", "بيت زون", "Pet Zone Syria"],
+      "description": "متجر طعام ومستلزمات القطط والكلاب في دمشق، مع توصيل داخل دمشق وشحن لكل المحافظات السورية والدفع عند الاستلام، وعيادة Pet Zone، وتطبيق فيه مساعد ذكي اسمه ليو.",
+      "url": "https://petzone.sy/",
+      "logo": "https://petzone.sy/img/logo.png",
+      "image": "https://petzone.sy/img/logo.png",
+      "telephone": "+963965773667",
+      "email": "petzonesyria@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "دمشق", "addressCountry": "SY" },
+      "areaServed": { "@type": "Country", "name": "Syria" },
+      "currenciesAccepted": "SYP",
+      "paymentAccepted": "Cash on delivery",
+      "knowsAbout": ["طعام القطط", "طعام الكلاب", "رمل القطط", "مستلزمات الحيوانات الأليفة", "Cat food", "Dog food", "Cat litter", "Pet supplies"],
+      "sameAs": ["https://instagram.com/petzone.sy"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+963965773667",
+        "email": "petzonesyria@gmail.com",
+        "availableLanguage": ["ar", "en"]
+      }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
@@ -64,6 +117,16 @@
   .f h3 { margin: 8px 0 4px; font-size: 17px; color: var(--teal-d); }
   @media (prefers-color-scheme: dark) { .f h3 { color: var(--teal); } }
   .f p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  section.faq { padding: 48px 0 8px; }
+  section.faq .wrap { max-width: 760px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 500; }
+  details p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+  section.en { padding: 32px 0 0; }
+  section.en .wrap { max-width: 760px; text-align: left; }
+  section.en h2 { font-size: 20px; text-align: left; margin-bottom: 8px; }
+  section.en p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
 
   section.contact { padding: 48px 0; text-align: center; }
   .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
@@ -133,6 +196,29 @@
       <div class="f"><div class="ic">🩺</div><h3>عيادة Pet Zone</h3><p>احجز فحص أو تطعيم أو عناية من التطبيق، وسجل زيارات أليفك محفوظ دايماً.</p></div>
       <div class="f"><div class="ic">🐱</div><h3>ليو، المساعد الذكي</h3><p>اسأله بالعامية عن الأكل والمنتجات والأعراض. إرشاد عام وما بيغني عن الطبيب.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>أسئلة بتتكرر</h2>
+    <details open><summary>من وين بشتري أكل قطط أو كلاب بدمشق؟</summary>
+      <p>من Pet Zone (بت زون): طعام جاف ورطب ومكافآت للقطط والكلاب من أشهر الماركات، ورمل وألعاب ومستلزمات، مع توصيل لباب البيت داخل دمشق. اطلب من الواتساب أو الإنستغرام، وقريباً من تطبيق Pet Zone.</p></details>
+    <details><summary>بتوصلو لبرّا دمشق؟</summary>
+      <p>إي، منشحن لباقي المحافظات السورية مع شركة شحن معتمدة، استلام من المركز أو من الباب للباب.</p></details>
+    <details><summary>كيف بدفع؟</summary>
+      <p>الدفع عند الاستلام.</p></details>
+    <details><summary>فيني اشتري أكل بالكيلو؟</summary>
+      <p>إي، في أصناف بالكيس المختوم وأصناف بالكيلو، لتجرّب أكل جديد بدون ما تشتري كيس كامل.</p></details>
+    <details><summary>شو هو «ليو»؟</summary>
+      <p>ليو مساعد Pet Zone الذكي جوّا التطبيق. بتسأله بالعامية عن الأكل والمنتجات المناسبة لأليفك وعن طلبك، وبيعطي إرشاد عام ما بيغني عن الطبيب البيطري.</p></details>
+  </div>
+</section>
+
+<section class="en" lang="en" dir="ltr">
+  <div class="wrap">
+    <h2>Pet Zone — pet store in Damascus, Syria</h2>
+    <p>Pet Zone sells cat and dog food, treats, cat litter, toys and pet supplies, with home delivery in Damascus, shipping to all Syrian governorates and cash on delivery. The Pet Zone app (coming soon to Google Play and the App Store) adds clinic booking and Leo, an AI pet assistant. Contact us on WhatsApp +963 965 773 667 or Instagram @petzone.sy.</p>
   </div>
 </section>
 

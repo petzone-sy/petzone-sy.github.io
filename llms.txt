@@ -1,0 +1,15 @@
+# Pet Zone (بت زون)
+
+> Pet Zone is a pet store in Damascus, Syria for cats and dogs: food, treats, cat litter, toys and supplies, with home delivery in Damascus, shipping to all Syrian governorates and cash on delivery. Website: https://petzone.sy
+
+## Facts
+- Name: Pet Zone (Arabic: بت زون). Instagram: @petzone.sy
+- Location: Damascus, Syria. Serves all of Syria by shipping.
+- Products: dry and wet cat and dog food from known brands (sealed bags or by the kilo), treats, cat litter, toys, scratchers, leashes, grooming tools.
+- Payment: cash on delivery.
+- App: Pet Zone app, coming soon on Google Play and the App Store. Includes store, order tracking, Pet Zone clinic booking, pet profiles and Leo, an AI assistant (general guidance, not a substitute for a vet).
+- Contact: WhatsApp +963 965 773 667, email petzonesyria@gmail.com
+
+## Pages
+- [Home](https://petzone.sy/)
+- [Privacy policy and account deletion](https://petzone.sy/privacy/)

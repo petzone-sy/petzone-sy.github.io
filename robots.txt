@@ -1,0 +1,5 @@
+# كل محركات البحث ومساعدات الذكاء الاصطناعي (ومنها Google وGemini) مسموح لها تقرا الموقع
+User-agent: *
+Allow: /
+
+Sitemap: https://petzone.sy/sitemap.xml
