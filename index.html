@@ -27,7 +27,8 @@
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
 
   header { padding: 20px 0; }
-  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  /* اللوغو عاليسار ورابط السياسة عاليمين */
+  header .wrap { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 12px; }
   .logo { height: 44px; width: auto; }
   @media (prefers-color-scheme: dark) { .logo { background: #fff; border-radius: 10px; padding: 4px 8px; } }
   .nav a { text-decoration: none; color: var(--teal-d); font-weight: 500; font-size: 14px; }
